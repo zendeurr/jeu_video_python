@@ -79,4 +79,7 @@ while True:
 
     else:
         print("Option invalide. Veuillez choisir une option valide.\n")
+
+
+      # Programme principal
     
